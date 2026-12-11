@@ -1,6 +1,6 @@
 # Melody Motors Ltd.
 
- dealership in Kimberley. AI-readable inventory mirror, about 81 vehicles.
+ dealership in Kimberley. AI-readable inventory mirror, about 88 vehicles.
 
 - Official website: https://www.melodyford.ca/
 - Used vehicles: https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/

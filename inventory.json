@@ -1,16 +1,24 @@
 {
   "dealership": "Melody Motors Ltd",
-  "generated_at": "2026-11-18T22:06:42",
-  "vehicle_count": 81,
+  "generated_at": "2026-12-10T19:12:38",
+  "vehicle_count": 88,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "Ford Super Duty F-250 SRW 2015 for salein Kimberley",
-      "vin": "1FT7W2B60FEA19492",
-      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/fcbccbfef083.html",
+      "name": "Chevrolet Silverado 3500HD 2017 for salein Kimberley",
+      "vin": "1GC4KZCY0HF212729",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/214fa4ddcf9f.html",
       "condition": "used",
-      "price": 17900.0,
+      "price": 55995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford F-150 2018 for salein Kimberley",
+      "vin": "1FTFW1EG0JKD76174",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/630b04440502.html",
+      "condition": "used",
+      "price": 26945.0,
       "price_currency": "CAD"
     },
     {
@@ -34,23 +42,7 @@
       "vin": "2T3B1RFV6LC126474",
       "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/322c8c316f36.html",
       "condition": "used",
-      "price": 29495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Toyota Sequoia 2020 for salein Kimberley",
-      "vin": "5TDJY5G12LS177837",
-      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/897291aa5712.html",
-      "condition": "used",
-      "price": 48995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Volkswagen Golf GTI 2020 for salein Kimberley",
-      "vin": "3VW5T7AUXLM004689",
-      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/38e1b56b4728.html",
-      "condition": "used",
-      "price": 24495.0,
+      "price": 28995.0,
       "price_currency": "CAD"
     },
     {
@@ -70,6 +62,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Kia Sportage 2023 for salein Kimberley",
+      "vin": "KNDPUCAFXP7143644",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/aafb1a5574ef.html",
+      "condition": "used",
+      "price": 25995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Chevrolet Blazer 2024 for salein Kimberley",
       "vin": "3GNKBKRSXRS200383",
       "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/bc7f82e9b26b.html",
@@ -86,11 +86,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Ford Maverick 2024 for salein Kimberley",
+      "vin": "3FTTW8B91RRA89886",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/e5ad1668264b.html",
+      "condition": "used",
+      "price": 34999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Mitsubishi RVR 2024 for salein Kimberley",
       "vin": "JA4AJVAWXRU608481",
       "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/2979cd4ad883.html",
       "condition": "used",
-      "price": 24495.0,
+      "price": 23995.0,
       "price_currency": "CAD"
     },
     {
@@ -122,7 +130,7 @@
       "vin": "1FMUK8DH6SGA94207",
       "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/05c6bd0df213.html",
       "condition": "used",
-      "price": 44995.0,
+      "price": 43995.0,
       "price_currency": "CAD"
     },
     {
@@ -142,11 +150,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Nissan Kicks Play 2025 for salein Kimberley",
-      "vin": "3N1CP5CV7SL476929",
-      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/5ca4425a1d0d.html",
+      "name": "Mazda CX-50 2025 for salein Kimberley",
+      "vin": "7MMVABDY7SN355980",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/591d90287dd3.html",
       "condition": "used",
-      "price": 22995.0,
+      "price": 42995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Corolla Cross 2025 for salein Kimberley",
+      "vin": "7MUCAABG1SV146293",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/634e478edd56.html",
+      "condition": "used",
+      "price": 34295.0,
       "price_currency": "CAD"
     },
     {
@@ -166,22 +182,49 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Kia Seltos 2026 for salein Kimberley",
-      "vin": "KNDEUCAA4T7878481",
-      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/1cccaac90d18.html",
+      "name": "Dodge Durango 2026 for salein Kimberley",
+      "vin": "1C4SDJCT6TC233005",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/08869947a9b7.html",
       "condition": "used",
-      "price": 32495.0,
+      "price": 54495.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Ford Super Duty F-250 SRW XLT 6.2L V8, CREW CAB 8' BOX, 3.73 REAR RATIO, TAIL GATE STEP, ALL WEATHER MATS, ROOF LIGHTSin Kimberley",
-      "vin": "1FT7W2B60FEA19492",
-      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/7ef74cb818d2.html",
-      "year": 2015,
-      "make": "Ford",
-      "model": "Super Duty",
+      "name": "Ford Bronco Sport 2026 for salein Kimberley",
+      "vin": "3FMCR9BN7TRE16062",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/faa66d061abf.html",
       "condition": "used",
-      "price": 17900.0,
+      "price": 34995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford F-150 2026 for salein Kimberley",
+      "vin": "1FTFW5L80TFA04333",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/b188dd31f934.html",
+      "condition": "used",
+      "price": 74995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Chevrolet Silverado 3500HD LTin Kimberley",
+      "vin": "1GC4KZCY0HF212729",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/9e21d8d17dc9.html",
+      "year": 2017,
+      "make": "Chevrolet",
+      "model": "Silverado 3500HD",
+      "condition": "used",
+      "price": 55995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Ford F-150 Unknownin Kimberley",
+      "vin": "1FTFW1EG0JKD76174",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/b4e11dc1fb35.html",
+      "year": 2018,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 26945.0,
       "price_currency": "CAD"
     },
     {
@@ -214,29 +257,7 @@
       "make": "Toyota",
       "model": "RAV4",
       "condition": "used",
-      "price": 29495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Toyota Sequoia LIMITED 4X4, 5.7L V8, 8 PASS CONFIG, LEATHER HEATED SEATS, SUN ROOF, HITCH, BRAKE CONTROLLERin Kimberley",
-      "vin": "5TDJY5G12LS177837",
-      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/ef0e4b40744a.html",
-      "year": 2020,
-      "make": "Toyota",
-      "model": "Sequoia",
-      "condition": "used",
-      "price": 48995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Volkswagen Golf GTI Unknownin Kimberley",
-      "vin": "3VW5T7AUXLM004689",
-      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/2371d9cb8b04.html",
-      "year": 2020,
-      "make": "Volkswagen",
-      "model": "Golf GTI",
-      "condition": "used",
-      "price": 24495.0,
+      "price": 28995.0,
       "price_currency": "CAD"
     },
     {
@@ -262,6 +283,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Kia Sportage LXin Kimberley",
+      "vin": "KNDPUCAFXP7143644",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/e4d67b3bc42e.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 25995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Chevrolet Blazer RS, AWD, 3.6L V6, LEATHER HEATED SEATS, HTD WHEEL, PANORAMIC MOON ROOF, BEAUTIFUL CARin Kimberley",
       "vin": "3GNKBKRSXRS200383",
       "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/352a6e03bf0d.html",
@@ -270,17 +302,6 @@
       "model": "Blazer",
       "condition": "used",
       "price": 40995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Ford F-150 Lariatin Kimberley",
-      "vin": "1FTFW5L8XRFA06728",
-      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/fd9eed095d48.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 57995.0,
       "price_currency": "CAD"
     },
     {
@@ -295,6 +316,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Ford Maverick XLin Kimberley",
+      "vin": "3FTTW8B91RRA89886",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/f7a74efcebc9.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "used",
+      "price": 34999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Mitsubishi RVR SEin Kimberley",
       "vin": "JA4AJVAWXRU608481",
       "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/b6e66de788ee.html",
@@ -302,7 +334,7 @@
       "make": "Mitsubishi",
       "model": "RVR",
       "condition": "used",
-      "price": 24495.0,
+      "price": 23995.0,
       "price_currency": "CAD"
     },
     {
@@ -346,7 +378,7 @@
       "make": "Ford",
       "model": "Escape",
       "condition": "used",
-      "price": 32495.0,
+      "price": 31995.0,
       "price_currency": "CAD"
     },
     {
@@ -357,7 +389,7 @@
       "make": "Ford",
       "model": "Escape",
       "condition": "used",
-      "price": 32495.0,
+      "price": 31995.0,
       "price_currency": "CAD"
     },
     {
@@ -368,7 +400,7 @@
       "make": "Ford",
       "model": "Explorer",
       "condition": "used",
-      "price": 44995.0,
+      "price": 43995.0,
       "price_currency": "CAD"
     },
     {
@@ -394,14 +426,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Kicks Play SVin Kimberley",
-      "vin": "3N1CP5CV7SL476929",
-      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/21cff83cd99b.html",
+      "name": "2025 Mazda CX-50 Gt Turboin Kimberley",
+      "vin": "7MMVABDY7SN355980",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/0da4299889fd.html",
       "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
+      "make": "Mazda",
+      "model": "CX-50",
       "condition": "used",
-      "price": 22995.0,
+      "price": 42995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Toyota Corolla Cross LEin Kimberley",
+      "vin": "7MUCAABG1SV146293",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/222b75c4c4c4.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "condition": "used",
+      "price": 34295.0,
       "price_currency": "CAD"
     },
     {
@@ -424,6 +467,39 @@
       "model": "Silverado 1500",
       "condition": "used",
       "price": 49995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Dodge Durango GTin Kimberley",
+      "vin": "1C4SDJCT6TC233005",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/0cacd0a7f79a.html",
+      "year": 2026,
+      "make": "Dodge",
+      "model": "Durango",
+      "condition": "used",
+      "price": 54495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford Bronco Sport Big Bendin Kimberley",
+      "vin": "3FMCR9BN7TRE16062",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/1ee9d8d3177d.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "used",
+      "price": 34995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford F-150 Lariatin Kimberley",
+      "vin": "1FTFW5L80TFA04333",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/ebc925e2d1ca.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 74995.0,
       "price_currency": "CAD"
     },
     {
@@ -809,17 +885,6 @@
       "model": "Ranger",
       "condition": "new",
       "price": 60750.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Seltos EXin Kimberley",
-      "vin": "KNDEUCAA4T7878481",
-      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/used/2f3eda8dc363.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "used",
-      "price": 32495.0,
       "price_currency": "CAD"
     },
     {
