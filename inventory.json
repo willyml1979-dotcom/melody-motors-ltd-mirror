@@ -1,6 +1,6 @@
 {
   "dealership": "Melody Motors Ltd",
-  "generated_at": "2026-12-10T19:12:38",
+  "generated_at": "2026-12-10T19:23:38",
   "vehicle_count": 88,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -516,12 +516,12 @@
     {
       "name": "New 2026 Ford Bronco Outer Banksin Kimberley",
       "vin": "1FMEE8BP9TLB89021",
-      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/dfad8e681e02.html",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/bc94469ad905.html",
       "year": 2026,
       "make": "Ford",
       "model": "Bronco",
       "condition": "new",
-      "price": 75425.0,
+      "price": 70175.0,
       "price_currency": "CAD"
     },
     {
@@ -547,7 +547,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Ford Bronco Sport BADLANDS - 0% Financing!!!in Kimberley",
+      "name": "New 2026 Ford Bronco Sport BADLANDSin Kimberley",
       "vin": "3FMCR9DAXTRE84902",
       "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/2185f021769f.html",
       "year": 2026,
@@ -558,25 +558,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Ford Bronco Sport OUTER BANKS - Choose 0% or $4750 Cash Savings!!!in Kimberley",
+      "name": "New 2026 Ford Bronco Sport OUTER BANKSin Kimberley",
       "vin": "3FMCR9CN9TRE85902",
       "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/d53cc47d93e3.html",
       "year": 2026,
       "make": "Ford",
       "model": "Bronco Sport",
       "condition": "new",
-      "price": 46835.0,
+      "price": 41335.0,
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Ford Bronco Sport BIG BEND - Choose 0% or $3750 Cash Savings!!!in Kimberley",
+      "name": "New 2026 Ford Bronco Sport BIG BENDin Kimberley",
       "vin": "3FMCR9BN4TRE84920",
       "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/3a2b392d3029.html",
       "year": 2026,
       "make": "Ford",
       "model": "Bronco Sport",
       "condition": "new",
-      "price": 43660.0,
+      "price": 38410.0,
       "price_currency": "CAD"
     },
     {
@@ -587,7 +587,7 @@
       "make": "Ford",
       "model": "Bronco Sport",
       "condition": "new",
-      "price": 47040.0,
+      "price": 41540.0,
       "price_currency": "CAD"
     },
     {
@@ -631,29 +631,18 @@
       "make": "Ford",
       "model": "Explorer",
       "condition": "new",
-      "price": 70345.0,
+      "price": 66095.0,
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Ford F-150 XLT - Choose 0% or $8000 Cash Savings!!!in Kimberley",
-      "vin": "1FTFW3L89TKE02684",
-      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/45450b8f203f.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 80760.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Ford F-150 XLT - Choose 0% or $8000 Cash Savings!!!in Kimberley",
+      "name": "New 2026 Ford F-150 XLTin Kimberley",
       "vin": "1FTFW3L86TKE44455",
       "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/ac6878a1e706.html",
       "year": 2026,
       "make": "Ford",
       "model": "F-150",
       "condition": "new",
-      "price": 75685.0,
+      "price": 65935.0,
       "price_currency": "CAD"
     },
     {
@@ -668,47 +657,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Ford F-150 LOBO STX - Choose 0% or $7000 Cash Savings!!!in Kimberley",
-      "vin": "1FTEW2L54TFB68233",
-      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/02053f82426c.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 79245.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Ford F-150 LOBO STX - Choose 0% or $7000 Cash Savings!!!in Kimberley",
+      "name": "New 2026 Ford F-150 LOBO STXin Kimberley",
       "vin": "1FTEW2L50TFC04273",
       "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/06e3bc33cd1b.html",
       "year": 2026,
       "make": "Ford",
       "model": "F-150",
       "condition": "new",
-      "price": 78480.0,
+      "price": 69730.0,
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Ford F-150 XLT - Choose 0% or $8000 Cash Savings!!!in Kimberley",
+      "name": "New 2026 Ford F-150 XLTin Kimberley",
       "vin": "1FTEW3LP5TKE98705",
       "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/5a1f5b107220.html",
       "year": 2026,
       "make": "Ford",
       "model": "F-150",
       "condition": "new",
-      "price": 78355.0,
+      "price": 68605.0,
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Ford F-150 STX - Choose 0% or $7000 Cash Savings!!!in Kimberley",
+      "name": "New 2026 Ford F-150 STXin Kimberley",
       "vin": "1FTEW2LP8TKE98272",
       "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/9dc6b769006c.html",
       "year": 2026,
       "make": "Ford",
       "model": "F-150",
       "condition": "new",
-      "price": 69510.0,
+      "price": 60760.0,
       "price_currency": "CAD"
     },
     {
@@ -719,7 +697,18 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "new",
-      "price": 70990.0,
+      "price": 61240.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Ford F-150 XLTin Kimberley",
+      "vin": "1FTFW3L52TKE48170",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/c745d076a0b0.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 62470.0,
       "price_currency": "CAD"
     },
     {
@@ -730,7 +719,7 @@
       "make": "Ford",
       "model": "F-150 Hybrid",
       "condition": "new",
-      "price": 79030.0,
+      "price": 69280.0,
       "price_currency": "CAD"
     },
     {
@@ -741,18 +730,7 @@
       "make": "Ford",
       "model": "Maverick",
       "condition": "new",
-      "price": 47845.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Ford Maverick Lariatin Kimberley",
-      "vin": "3FTTW8S37TRB65114",
-      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/73dff1d20ad8.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Maverick",
-      "condition": "new",
-      "price": 54395.0,
+      "price": 45095.0,
       "price_currency": "CAD"
     },
     {
@@ -763,7 +741,7 @@
       "make": "Ford",
       "model": "Maverick",
       "condition": "new",
-      "price": 51495.0,
+      "price": 48745.0,
       "price_currency": "CAD"
     },
     {
@@ -851,7 +829,7 @@
       "make": "Ford",
       "model": "Ranger",
       "condition": "new",
-      "price": 63405.0,
+      "price": 61905.0,
       "price_currency": "CAD"
     },
     {
@@ -884,18 +862,40 @@
       "make": "Ford",
       "model": "Ranger",
       "condition": "new",
-      "price": 60750.0,
+      "price": 55050.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Bronco Sport Big Bendin Kimberley",
+      "vin": "3FMCR9BN6VRE05105",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/b8960422e60f.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "new",
+      "price": 43815.0,
       "price_currency": "CAD"
     },
     {
       "name": "New 2027 Ford Explorer Tremorin Kimberley",
       "vin": "1FMUK8JH0VGA84281",
-      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/86ca2c767a54.html",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/38387f48c21f.html",
       "year": 2027,
       "make": "Ford",
       "model": "Explorer",
       "condition": "new",
-      "price": 66492.0,
+      "price": 65242.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford F-150 XLTin Kimberley",
+      "vin": "1FTFW3L83VFA26771",
+      "url": "https://willyml1979-dotcom.github.io/melody-motors-ltd-mirror/new/3a56446f37d9.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 69645.0,
       "price_currency": "CAD"
     }
   ]
